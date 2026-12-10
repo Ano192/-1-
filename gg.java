@@ -128,5 +128,6 @@ public class gg {
         }
 
         scanner.close();
+// код писал IsrafilAsadov192
     }
 }
